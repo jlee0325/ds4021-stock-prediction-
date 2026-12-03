@@ -30,3 +30,12 @@ train = load_training_set()  # 17,685 rows, the four training years stacked
 ```
 
 `load_training_set()` adds a `Year` column, renames each year's price change column to `Next Year Price Var [%]`, and adds `Beat Median` (1 if the stock's next-year price change was above the median stock that year). `Beat Median` is the target for our research question.
+
+
+## Individual modeling assignments
+
+| Student | Member | Models | Notebook |
+|---|---|---|---|
+| 1 | Jonathan Lee | Penalized logistic regression (Ridge, Lasso or ElasticNet) and Support Vector Machine | `NOTEBOOKS/` (to be added) |
+| 2 | Audrey Stelle | Random Forest (bagging) and Gradient Boosting (boosting) | `NOTEBOOKS/student2_ensemble_models.ipynb` |
+| 3 | Claire Newsom | Neural network in PyTorch | `NOTEBOOKS/` (to be added) |
