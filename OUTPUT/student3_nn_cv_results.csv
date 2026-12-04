@@ -1,0 +1,2 @@
+model,ROC AUC (mean),ROC AUC (std),accuracy (mean),accuracy (std),F1 (mean),F1 (std),best hyperparameters
+Neural network,0.5692004982547368,0.03542328150626745,0.5544770703670603,0.03436134457366851,0.5243373419930005,0.09330062454359977,"{'hidden': (16,), 'dropout': 0.5, 'lr': 0.01, 'weight_decay': 0.01, 'epochs': 20}"
