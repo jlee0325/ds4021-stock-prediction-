@@ -35,7 +35,7 @@ This repository has everything for our final project: the data, one notebook for
 ```
 ds4021-stock-prediction-/
 ├── README.md                              this file
-├── final_report.pdf                       final report, 1 to 2 pages (to be added)
+├── final_report.pdf                       final report, 1 to 2 pages
 ├── load_data.py                           loads the data and builds the Beat Median target
 ├── requirements.txt                       Python packages and versions
 ├── Data/
@@ -48,17 +48,30 @@ ds4021-stock-prediction-/
 │   └── reporting_set/                     2018, only used in the final reporting-set evaluation
 │       └── 2018_Financial_Data.csv
 ├── NOTEBOOKS/
-│   ├── descriptive_analysis.ipynb         exploratory plots and summary statistics (to be added)
+│   ├── descriptive_analysis.ipynb         summary statistics and exploratory figures of the training set
 │   ├── student1_elasticnet_svm.ipynb      Student 1: ElasticNet logistic regression and SVM
 │   ├── student2_ensemble_models.ipynb     Student 2: Random Forest and Gradient Boosting
 │   ├── student3_nn_model.ipynb            Student 3: neural network in PyTorch
-│   └── final_reporting.ipynb              best model trained on 2014 to 2017 and tested on 2018
+│   └── final_reporting.ipynb              compares the five models, fits the best one (RBF SVM) on 2014 to 2017 and tests it on 2018
 └── OUTPUT/
     ├── student1_cv_by_year.csv            Student 1 metrics for each validation year
     ├── student1_cv_results.csv            Student 1 mean metrics and best hyperparameters
     ├── student2_ensemble_cv_by_year.csv   Student 2 metrics for each validation year
     ├── student2_ensemble_cv_results.csv   Student 2 mean metrics and best hyperparameters
-    └── nn_reporting_predictions.csv       neural network predictions on the 2018 reporting set
+    ├── student3_nn_cv_by_year.csv         Student 3 metrics for each validation year
+    ├── student3_nn_cv_results.csv         Student 3 mean metrics and best hyperparameters
+    ├── descriptive_summary_statistics.csv summary statistics of key indicators
+    ├── descriptive_market_by_year.png     share of stocks that went up and price changes by year
+    ├── descriptive_missing_values.png     missing values per indicator
+    ├── descriptive_sectors.png            company-years and share that beat the median by sector
+    ├── descriptive_indicators_vs_target.png  share that beat the median by fifth of three indicators
+    ├── descriptive_correlations.png       Spearman correlations between some indicators
+    ├── final_cv_model_comparison.csv      cross-validated results of all five models
+    ├── final_cv_comparison.png            figure comparing the five models
+    ├── final_reporting_results.csv        selected model's metrics on the 2018 reporting set
+    ├── final_reporting_confusion_roc.png  confusion matrix and ROC curve on the 2018 reporting set
+    ├── final_reporting_score_groups.png   share of 2018 stocks that beat the median, by model score
+    └── svm_reporting_predictions.csv      the selected model's prediction for each 2018 stock
 ```
 
 ### Section 3: Group member responsibilities
